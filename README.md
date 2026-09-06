@@ -4,6 +4,8 @@
 
 Olá, me chamo Pedro de Paula Santos, tenho 20 anos, atualmente estou cursando Análise e Desenvolvimento de Sistemas na instituição "Faculdade de Tecnologia do Estado de São Paulo", FATEC-SP. Cursei o meu Ensino Médio Integrado ao Técnico, no curso "Desenvolvimento de Sistemas" na Escola Técnica Estadual (ETEC) de Poá-SP. Ademais, realizei um curso de inglês durante 5 anos, tendo chegado ao nível avançado e conquistado um certificado do curso.
 
+Quanto às habilidades/competências, possuo afinidade com algumas ferramentas e linguagens, tais como: Python, Pacote Office, Power BI, SQL, Comunicação. Infelizmente não obtive oportunidades de experiências de trabalho. Sinta-se à vontade para visualizar alguns projetos que fiz.
+
 Em busca de uma oportunidade de Estágio.
 
 <p align="left">
